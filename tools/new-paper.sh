@@ -67,9 +67,9 @@ fi
 mkdir -p "$PAPER_DIR/figures"
 
 # Copy shared files
-cp "$SHARED_DIR/templates/preamble.tex" "$PAPER_DIR/"
+cp "$SHARED_DIR/preamble.tex" "$PAPER_DIR/"
 cp "$REPO_DIR/papers/references.bib" "$PAPER_DIR/"
-cp "$SHARED_DIR/templates/main.tex" "$PAPER_DIR/"
+cp "$SHARED_DIR/main.tex" "$PAPER_DIR/"
 
 # Create section files to match template structure
 touch "$PAPER_DIR/00-abstract.tex"
